@@ -1,15 +1,17 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import CrudExample from './screens/CrudExample';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+     <CrudExample />
+     <StatusBar style="auto" />
     </View>
   );
 }
 
+// Styles de base pour l'application
 const styles = StyleSheet.create({
   container: {
     flex: 1,
